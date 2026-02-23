@@ -11,6 +11,7 @@ import {
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 
 export const CHAT_MODELS = [
+  'gemini-2.5-flash-lite',
   'gemini-3-flash-preview',
   'gemini-2.5-flash',
 ] as const;
